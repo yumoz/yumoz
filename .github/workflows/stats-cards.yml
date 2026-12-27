@@ -7,7 +7,8 @@ on:
   push:
     branches: [main]
     paths:
-      - ".github/workflows/stats-cards.yml" # Auto-generate on merge without triggering loops
+      - ".github/workflows/stats-cards.yml"
+      - ".github/scripts/**"
 
 permissions:
   contents: write
@@ -18,21 +19,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Generate stats card (light)
-        uses: readme-tools/github-readme-stats-action@v1
-        with:
-          card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&theme=default
-          path: profile/stats-light.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Generate stats card (dark)
-        uses: readme-tools/github-readme-stats-action@v1
-        with:
-          card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&theme=dark
-          path: profile/stats-dark.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Generate stats card (light & dark)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          STATS_USERNAME: ${{ github.repository_owner }}
+        run: python3 .github/scripts/generate_stats.py
 
       - name: Generate top-langs card (light)
         uses: readme-tools/github-readme-stats-action@v1
