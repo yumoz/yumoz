@@ -55,14 +55,6 @@
   <img src="https://streak-stats.demolab.com/?user=yumoz&hide_border=true" alt="GitHub 连续贡献" width="56%" />
 </p>
 
-## 贡献贪吃蛇动画
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yumoz/yumoz/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yumoz/yumoz/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub 贡献贪吃蛇" src="https://raw.githubusercontent.com/yumoz/yumoz/output/github-contribution-grid-snake.svg" width="100%" />
-</picture>
-
 ---
 
 ## 最新博客文章

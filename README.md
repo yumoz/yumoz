@@ -55,14 +55,6 @@
   <img src="https://streak-stats.demolab.com/?user=yumoz&hide_border=true" alt="GitHub Streak" width="56%" />
 </p>
 
-## Contribution Snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yumoz/yumoz/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yumoz/yumoz/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/yumoz/yumoz/output/github-contribution-grid-snake.svg" width="100%" />
-</picture>
-
 ---
 
 ## Latest Blog Posts
