@@ -1,15 +1,22 @@
-
-    <svg width="576.5"  height="120" viewBox="0 0 576.5 120" fill="#fffefe" xmlns="http://www.w3.org/2000/svg">
-    <style>
-    .text { font: 600 16px 'Segoe UI', Ubuntu, Sans-Serif; fill: #2f80ed }
-    .small { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #434d58 }
-    .gray { fill: #858585 }
-    </style>
-    <rect x="0.5" y="0.5" width="575.5" height="99%" rx="4.5" fill="#fffefe" stroke="#e4e2e2"/>
-    <text x="25" y="45" class="text">Something went wrong! file an issue at https://tiny.one/readme-stats</text>
-    <text data-testid="message" x="25" y="55" class="text small">
-      <tspan x="25" dy="18">Resource not accessible by integration</tspan>
-      <tspan x="25" dy="18" class="gray">OK</tspan>
-    </text>
-    </svg>
-  
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="180" viewBox="0 0 495 180">
+<rect x="0.5" y="0.5" width="494" height="179" rx="6" fill="#ffffff" stroke="#e4e2e2"/>
+<text x="25" y="34" fill="#2f80ed" font-family="Segoe UI, Ubuntu, sans-serif" font-size="17" font-weight="600">yumoz&#x27;s GitHub Stats</text>
+<g transform="translate(25, 55) scale(0.85)"><path d="M12 2l2.95 6.02 6.65.96-4.8 4.68 1.13 6.61L12 17.17l-5.93 3.1 1.13-6.61-4.8-4.68 6.65-.96L12 2z" fill="#2f80ed" opacity="0.9"/></g>
+<text x="47" y="68" fill="#434d58" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">Total Stars:</text>
+<text x="205" y="68" text-anchor="end" fill="#2f80ed" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="600">2</text>
+<g transform="translate(270, 55) scale(0.85)"><path d="M12 2l2.95 6.02 6.65.96-4.8 4.68 1.13 6.61L12 17.17l-5.93 3.1 1.13-6.61-4.8-4.68 6.65-.96L12 2z" fill="#2f80ed" opacity="0.9"/></g>
+<text x="292" y="68" fill="#434d58" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">Commits (last year):</text>
+<text x="450" y="68" text-anchor="end" fill="#2f80ed" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="600">228</text>
+<g transform="translate(25, 93) scale(0.85)"><path d="M12 2l2.95 6.02 6.65.96-4.8 4.68 1.13 6.61L12 17.17l-5.93 3.1 1.13-6.61-4.8-4.68 6.65-.96L12 2z" fill="#2f80ed" opacity="0.9"/></g>
+<text x="47" y="106" fill="#434d58" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">Pull Requests:</text>
+<text x="205" y="106" text-anchor="end" fill="#2f80ed" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="600">0</text>
+<g transform="translate(270, 93) scale(0.85)"><path d="M12 2l2.95 6.02 6.65.96-4.8 4.68 1.13 6.61L12 17.17l-5.93 3.1 1.13-6.61-4.8-4.68 6.65-.96L12 2z" fill="#2f80ed" opacity="0.9"/></g>
+<text x="292" y="106" fill="#434d58" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">Issues:</text>
+<text x="450" y="106" text-anchor="end" fill="#2f80ed" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="600">0</text>
+<g transform="translate(25, 131) scale(0.85)"><path d="M12 2l2.95 6.02 6.65.96-4.8 4.68 1.13 6.61L12 17.17l-5.93 3.1 1.13-6.61-4.8-4.68 6.65-.96L12 2z" fill="#2f80ed" opacity="0.9"/></g>
+<text x="47" y="144" fill="#434d58" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">Followers:</text>
+<text x="205" y="144" text-anchor="end" fill="#2f80ed" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="600">3</text>
+<g transform="translate(270, 131) scale(0.85)"><path d="M12 2l2.95 6.02 6.65.96-4.8 4.68 1.13 6.61L12 17.17l-5.93 3.1 1.13-6.61-4.8-4.68 6.65-.96L12 2z" fill="#2f80ed" opacity="0.9"/></g>
+<text x="292" y="144" fill="#434d58" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">Public Repos:</text>
+<text x="450" y="144" text-anchor="end" fill="#2f80ed" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="600">11</text>
+</svg>

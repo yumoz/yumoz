@@ -29,6 +29,8 @@ jobs:
 
       - name: Publish to output branch
         uses: crazy-max/ghaction-github-pages@v5
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           target_branch: output
           build_dir: dist

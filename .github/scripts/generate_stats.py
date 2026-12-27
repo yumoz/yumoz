@@ -48,14 +48,15 @@ def http_json(url: str, payload: dict | None = None, rest: bool = False) -> dict
 
 
 def fetch_stats() -> dict:
+    # 1. REST API: basic counts and stars (stable, no partial-null GraphQL nodes).
+    profile = http_json(f"https://api.github.com/users/{LOGIN}", rest=True)
+    repos = http_json(f"https://api.github.com/users/{LOGIN}/repos?per_page=100&type=owner", rest=True)
+    stars = sum((r or {}).get("stargazers_count", 0) for r in (repos or []) if r and not r.get("fork"))
+
+    # 2. GraphQL: only flat scalar counters on contributionsCollection (allowed for GITHUB_TOKEN).
     query = """
     query($login: String!) {
       user(login: $login) {
-        followers { totalCount }
-        repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
-          totalCount
-          nodes { stargazers { totalCount } }
-        }
         contributionsCollection {
           totalCommitContributions
           totalPullRequestContributions
@@ -68,30 +69,15 @@ def fetch_stats() -> dict:
         "https://api.github.com/graphql",
         {"query": query, "variables": {"login": LOGIN}},
     )
-    user = (result.get("data") or {}).get("user")
-    if user:
-        repos = user["repositories"]["nodes"]
-        stars = sum(r["stargazers"]["totalCount"] for r in repos)
-        cc = user["contributionsCollection"]
-        return {
-            "Total Stars": stars,
-            "Commits (last year)": cc["totalCommitContributions"] or 0,
-            "Pull Requests": cc["totalPullRequestContributions"] or 0,
-            "Issues": cc["totalIssueContributions"] or 0,
-            "Followers": user["followers"]["totalCount"],
-            "Public Repos": user["repositories"]["totalCount"],
-        }
+    if result.get("errors"):
+        print("GraphQL partial/full errors:", result["errors"], file=sys.stderr)
+    cc = (((result.get("data") or {}).get("user") or {}).get("contributionsCollection")) or {}
 
-    # REST fallback for basic metrics if GraphQL is partially unavailable.
-    print("GraphQL stats failed, falling back to REST:", result, file=sys.stderr)
-    profile = http_json(f"https://api.github.com/users/{LOGIN}", rest=True)
-    repos = http_json(f"https://api.github.com/users/{LOGIN}/repos?per_page=100&type=owner", rest=True)
-    stars = sum(r.get("stargazers_count", 0) for r in repos if not r.get("fork"))
     return {
         "Total Stars": stars,
-        "Commits (last year)": 0,
-        "Pull Requests": 0,
-        "Issues": 0,
+        "Commits (last year)": cc.get("totalCommitContributions") or 0,
+        "Pull Requests": cc.get("totalPullRequestContributions") or 0,
+        "Issues": cc.get("totalIssueContributions") or 0,
         "Followers": profile.get("followers", 0),
         "Public Repos": profile.get("public_repos", 0),
     }
