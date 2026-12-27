@@ -3,30 +3,15 @@
 [![GitHub followers](https://img.shields.io/github/followers/yumoz?style=social)](https://github.com/yumoz)
 [![Blog](https://img.shields.io/badge/Blog-CSDN-ff69b4)](https://blog.csdn.net/qq_37857219?spm=1000.2115.3001.5343)
 
-> 一个热爱技术、乐于分享的开发者 | 全栈路上的践行者
+---
+
+## 📌 About Me
+
+- 📫 **mail**：[zealouszxl@163.com](mailto:zealouszxl@163.com) 
 
 ---
 
-## 📌 关于我 (About Me)
-
-- 📫 **联系我**：[zealouszxl@163.com](mailto:zealouszxl@163.com) 或通过下方社交平台
-- 😄 **我的昵称**：He/Him | 叫我 "Yumoz" 就好
-
----
-
-## 🛠️ 技术栈 (Tech Stack)
-
-| 类别 | 技术 |
-| :--- | :--- |
-| **后端** | C++, Java (Spring Boot), Golang, Python |
-| **前端** | Vue.js, React, TypeScript |
-| **数据库** | MySQL, PostgreSQL, Sqlite |
-| **DevOps** | Docker, Kubernetes, GitHub Actions |
-| **其他** | Linux, Nginx |
-
----
-
-## 📊 GitHub 统计 (Stats)
+## 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=yumoz&show_icons=true&theme=radical&count_private=true" alt="Yumoz's GitHub stats" width="48%" />
@@ -35,7 +20,7 @@
 
 ---
 
-## 📝 最新博客 (Latest Blog Posts)
+## 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
 - [阿里云与Xshell连接问题总结]([https://blog.csdn.net/qq_37857219/article/details/xxxxx](https://blog.csdn.net/qq_37857219/article/details/124387975?spm=1001.2014.3001.5501))
@@ -45,7 +30,7 @@
 
 ---
 
-## 🌐 找到我 (Find Me)
+## 🌐 Find Me
 
 <p align="left">
   <a href="https://github.com/yumoz" target="_blank">
